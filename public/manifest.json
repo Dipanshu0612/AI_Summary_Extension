@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Daily Report Generator",
+  "version": "1.0.0",
+  "description": "Generate daily reports from CRM timesheets using AI",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "options_page": "index.html#settings"
+}
